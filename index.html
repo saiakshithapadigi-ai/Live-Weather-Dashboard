@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast - Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>☀️ SkyCast</h1>
+        <p>Live Weather Dashboard</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Weather Forecast</h2>
+            <p>Find the weather in your city</p>
+
+            <form id="weatherForm">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Enter city name (e.g. Pune)"
+                    required
+                >
+                <button type="submit">Search</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section id="currentWeather" class="weather-card hidden">
+            <h2 id="cityName"></h2>
+            <div id="weatherIcon">🌤️</div>
+            <h1 id="temperature"></h1>
+            <p id="description"></p>
+
+            <div class="details">
+                <p>Feels Like: <span id="feelsLike"></span></p>
+                <p>Humidity: <span id="humidity"></span></p>
+                <p>Wind Speed: <span id="windSpeed"></span></p>
+            </div>
+        </section>
+
+        <section id="forecastSection" class="hidden">
+            <h2>5-Day Forecast</h2>
+            <div id="forecast" class="forecast-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Powered by Open-Meteo API</p>
+        <p>© 2026 SkyCast Weather Dashboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
